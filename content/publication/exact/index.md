@@ -32,7 +32,7 @@ show_date: false
 publication_types: ['3']
 
 # Publication name and optional abbreviated publication name.
-publication: Major Revision at _Medical Decision Making_
+publication: Minor Revision at _Medical Decision Making_
 publication_short: 
 
 abstract: 
