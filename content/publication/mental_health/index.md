@@ -27,7 +27,7 @@ show_date: false
 publication_types: ['3']
 
 # Publication name and optional abbreviated publication name.
-publication: Submitted to _Management Science_
+publication: Under Review at _Management Science_
 publication_short: 
 
 abstract: 
